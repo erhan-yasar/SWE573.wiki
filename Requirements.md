@@ -1,13 +1,22 @@
 # 1-) General
 1.1 System shall be a web application.
+
 1.2 System shall allow user to log in.
+
 1.3 System shall allow user to submit a story.
+
 1.4 The story(1.3) shall have a date and time or time period.
+
 1.5 The story(1.3) shall have a location.
+
 1.6 The story(1.3) shall have labels.
+
 1.7 System shall allow other users to comment on a story if they logged in.
+
 1.8 System shall allow other users to like a story.
+
 1.9 System shall allow users to search a story.
+
 
 # 2-) Authentication
 
